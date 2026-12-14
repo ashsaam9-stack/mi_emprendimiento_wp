@@ -1,55 +1,49 @@
-# Entrega Final del Examen — Studio Ash
+# Entrega Examen — Studio Ash
 
-* **Emprendimiento:** Studio Ash — Lashes · Brows · Beauty
-* **Sitio en producción:** https://studioash.infinityfree.me/
-* **Repositorio:** https://github.com/ashsaam9-stack/mi_emprendimiento_wp
-* **Fecha de entrega:** 13 de diciembre de 2026
-
----
-
-## 1. Camino elegido
-
-Elegí el **Camino B — Desde cero (creación completa)**, partiendo desde la definición conceptual del emprendimiento **Studio Ash** (estudio de estética facial enfocado en extensiones de pestañas, lash lifting y depilación hindú) hasta el diseño de su identidad visual, prototipado inicial con IA en Stitch, construcción en entorno local con WordPress y publicación final en hosting gratuito (InfinityFree).
+* **Emprendimiento:** Studio Ash — Lashes • Brows • Beauty
+* **URL publicada en producción:** [https://studioash.infinityfree.me/](https://studioash.infinityfree.me/)
+* **Camino seleccionado:** Camino 1 — Tema de bloques **Twenty Twenty-Five** personalizado mediante el Editor del Sitio (Full Site Editing), tomando como referencia el prototipo diseñado en Google Stitch.
 
 ---
 
-## 2. Prototipo en Stitch vs. Home publicado en WordPress
+## Comparativa: Prototipo vs. Sitio Publicado
 
 ### Prototipo inicial (Stitch)
 ![Prototipo Stitch](./capturas/captura/capturas/PrototipoStitch.png)
-### Sitio final publicado en producción (`studioash.infinityfree.me`)
-![Home publicado](./capturas/captura/capturas/Screenshot%202026-12-14%20134733.png)
 
-### Principales ajustes realizados al pasar del prototipo a WordPress
-* **Hero y contraste del botón:** En el diseño original el botón *Agendar Cita* iba sobre la imagen oscura, pero al llevarlo a bloques de WordPress tapaba parcialmente la tipografía del logo (`LASHES · BROWS · BEAUTY`). Decidí ubicarlo en una franja limpia inmediatamente debajo del banner principal para asegurar lectura inmediata en menos de 5 segundos y evitar recortes en celular.
-* **Jerarquía de servicios:** Estructuré los tres servicios principales (*Extensiones de pestañas*, *Lash Lifting* y *Depilación Hindú*) en tres columnas equilibradas con fotografía real, descripción breve y enlace directo a la página de detalle.
-* **Accesibilidad y limpieza estructural:** Eliminé bloques vacíos residuales de la plantilla y redacté textos alternativos (`alt`) descriptivos para cada imagen de portada, además de enlazar las políticas legales reales en el pie de página.
+### Sitio final publicado en producción
+![Home publicado](./capturas/captura/capturas/02-home-publicado.png)
 
 ---
 
-## 3. Evidencias técnicas: Local, Producción y Lighthouse (Móvil)
+## Evidencias de Entorno Local y Producción
 
 ### Entorno local (LocalWP)
-* **Estado del entorno local:** El proyecto fue desarrollado inicialmente en LocalWP; al intentar levantar el servicio local para esta captura presentó un fallo de inicio de servicio (revisado en modo localhost), quedando pendiente de validación técnica con la docente. Se adjunta respaldo completo exportado desde producción.
+* **Estado del entorno local:** El sitio fue maquetado inicialmente en entorno local (LocalWP) antes de migrarlo a InfinityFree. Al intentar levantar el servicio local para esta captura final presentó un error de arranque de servicios en Windows, quedando pendiente de revisión técnica; se adjunta el respaldo completo exportado directamente desde producción.
 
-### Sitio en producción y respaldo (InfinityFree + All-in-One WP Migration)
-* **URL pública activa:** https://studioash.infinityfree.me/
-* **Copia de seguridad generada:** Respaldo completo creado desde WordPress con *All-in-One WP Migration* (14 de diciembre de 2026).
+### Sitio en producción y respaldo
+* **Hosting:** InfinityFree (`https://studioash.infinityfree.me/`)
+* **Copia de seguridad:** Generada el 14 de diciembre de 2026 con **All-in-One WP Migration** (`studioash-infinityfree-me-20261214-163850-4ow9p6tvrmb0.wpress`, 192.28 MB).
 
 ![Producción y respaldo](./capturas/captura/capturas/backups.png)
 
-### Auditoría Lighthouse en modo Móvil (con fecha)
-* **URL auditada:** `https://studioash.infinityfree.me/`
-* **Fecha de medición:** 14 de diciembre de 2026
-* **Resultados obtenidos:**
- * **Rendimiento (Performance):** 82 / 100 *(Nota: quedó en 82/100 por la redirección inicial `?i=1` → `?i=2` y los tiempos de respuesta propios del servidor gratuito InfinityFree).*
-  * **Accesibilidad (Accessibility):** 100 / 100
-  * **Prácticas recomendadas (Best Practices):** 100 / 100
-  * **SEO:** 100 / 100
-
-![Lighthouse móvil](./capturas/captura/capturas/05-lighthouse-movil.png)
 ---
 
-## 4. Reflexión final (12 líneas)
+## Auditoría Lighthouse en modo Móvil
 
-Construir el sitio web de **Studio Ash** desde cero me permitió comprender que diseñar una web real va mucho más allá de elegir colores bonitos o pedirle texto a una inteligencia artificial. El uso de Stitch y asistentes de IA aceleró enormemente la etapa inicial de ideación, estructura y redacción base, pero cada entrega requirió revisión crítica y adaptación manual para responder a la realidad de mi emprendimiento. Durante el proceso descubrí cómo pequeñas decisiones técnicas —como sacar el botón *Agendar Cita* de encima del banner para no tapar el logo, escribir textos alternativos descriptivos en las fotografías o ajustar las políticas de privacidad y cookies al funcionamiento real del formulario de contacto— marcan la diferencia en usabilidad, accesibilidad y confianza para una clienta. También aprendí a resolver problemas concretos propios del editor de bloques de WordPress, como patrones bloqueados, enlaces de administración mal pegados en el pie de página y limpieza de bloques vacíos que afectaban la presentación visual. Trabajar primero en entorno local y luego migrar a InfinityFree me dio seguridad para probar cambios sin miedo a romper el sitio publicado y entender la importancia de mantener copias de seguridad actualizadas. Finalmente, auditar el sitio en versión móvil con Lighthouse confirmó que cada detalle técnico influye en la experiencia real de quien visita la página desde el teléfono. Hoy me quedo con un sitio funcional, coherente con la identidad de Studio Ash y con la capacidad de mantenerlo y mejorarlo de forma autónoma.
+Medición realizada el **14 de diciembre de 2026** sobre `https://studioash.infinityfree.me/`:
+
+* **Rendimiento (Performance):** 82 / 100 *(Nota: obtuvo 82/100 debido a la redirección de seguridad inicial `?i=1` → `?i=2` y los tiempos de respuesta propios del servidor gratuito InfinityFree).*
+* **Accesibilidad (Accessibility):** 100 / 100
+* **Prácticas recomendadas (Best Practices):** 100 / 100
+* **SEO:** 100 / 100
+
+![Lighthouse móvil](./capturas/captura/capturas/05-lighthouse-movil.png)
+
+---
+
+## Reflexión Final
+
+Desarrollar el sitio web de **Studio Ash** bajo el Camino 1 utilizando el editor de bloques de **Twenty Twenty-Five** permitió trasladar la identidad visual elegante del prototipo en Stitch a un sitio real, autoadministrable y adaptado a dispositivos móviles. Durante el proceso se priorizó la **prueba de los 5 segundos** en la portada —integrando el logotipo, una propuesta de valor clara sobre extensiones de pestañas, lifting y diseño de cejas, y un botón de **Agendar Cita** con alto contraste—, además de separar la navegación principal en la cabecera y los enlaces legales (Política de Privacidad y Política de Cookies) en el pie de página.
+
+El mayor aprendizaje técnico estuvo en la optimización de accesibilidad, textos alternativos (`alt`) y SEO on-page con **Rank Math SEO**, logrando puntajes de **100/100** en Accesibilidad, Prácticas recomendadas y SEO en Lighthouse móvil, junto con una gestión responsable de respaldos mediante **All-in-One WP Migration** y seguridad con **Loginizer**.
