@@ -1,45 +1,28 @@
-# Studio Ash — Sitio Web Corporativo y de Reservas
+# Studio Ash — Sitio Web de Emprendimiento en WordPress
 
-Sitio web oficial de **Studio Ash**, estudio especializado en belleza, diseño de cejas, extensiones de pestañas y lash lifting. El proyecto fue desarrollado sobre WordPress con un enfoque en identidad visual limpia, navegación intuitiva en dispositivos móviles y captación de clientes mediante formulario de contacto directo.
+Proyecto de desarrollo web para **Studio Ash**, estudio especializado en extensiones de pestañas, lifting y diseño de cejas personalizado.
 
-* **URL en producción:** https://studioash.infinityfree.me
-
----
-
-## Requisitos Técnicos
-
-* **CMS:** WordPress (versión 6.x)
-* **Servidor / Hosting:** InfinityFree (PHP 8.x, MySQL / MariaDB)
-* **Tema activo:** Twenty Twenty-Five (Editor de Bloques / Full Site Editing)
-* **Plugins instalados y activos:**
-  1. **WPForms Lite:** Gestión del formulario de contacto y agendamiento.
-  2. **All-in-One WP Migration:** Generación de respaldos completos y migración del sitio.
-  3. **W3 Total Cache:** Optimización de caché y velocidad de carga.
-  4. **Really Simple SSL / Seguridad básica:** Gestión de certificado HTTPS y refuerzo de seguridad.
-  5. **Yoast SEO (o plugin SEO activo):** Optimización de metadatos y estructura para buscadores.
+* **URL en producción:** [https://studioash.infinityfree.me](https://studioash.infinityfree.me/)
+* **Camino elegido:** Camino 1 — Tema de bloques **Twenty Twenty-Five** personalizado en el Editor del Sitio (FSE) a partir del prototipo visual diseñado en Stitch.
+* **Plugins activos en producción:**
+  * **All-in-One WP Migration** (exportación y respaldo completo del sitio).
+  * **Rank Math SEO** (optimización de metadatos, títulos y estructura SEO).
+  * **Loginizer** (protección contra ataques de fuerza bruta en el acceso administrativo).
+  * **WPForms** (formulario de contacto y solicitud de citas).
 
 ---
 
-## Estructura del Sitio
+## Respaldo del Sitio (`.wpress`)
 
-* **Páginas principales:** Inicio, Servicios, Sobre mí, Blog y Contacto.
-* **Entradas de blog:** Artículos informativos sobre cuidados posteriores, comparativa *Lash Lifting vs. Extensiones*, tendencias y presentación del estudio.
+* **Archivo de respaldo:** `studioash-infinityfree-me-20261214-163850-4ow9p6tvrmb0.wpress` (192.28 MB, generado el 14 de diciembre de 2026 mediante All-in-One WP Migration).
+* **Ubicación / Enlace:** Resguardado en carpeta local de respaldos del proyecto y Google Drive privado del estudiante (no se sube directamente al repositorio para respetar el límite de tamaño de archivo de GitHub y resguardar credenciales de base de datos). Evidencia visual del respaldo generado disponible en [`proyecto/capturas/captura/capturas/backups.png`](./proyecto/capturas/captura/capturas/backups.png).
 
 ---
 
-## Guía de Respaldo y Reinstalación
+## Estructura del Repositorio
 
-### Cómo generar un respaldo (Backup)
-1. Ingresar al panel de administración de WordPress (`/wp-admin`).
-2. En el menú lateral izquierdo, ir a **All-in-One WP Migration > Exportar**.
-3. Hacer clic en **Exportar a > Archivo**.
-4. Esperar a que el sistema empaquete la base de datos, medios, temas y plugins.
-5. Descargar el archivo generado con extensión `.wpress` y guardarlo en un almacenamiento seguro (local o en la nube).
-
-### Cómo reinstalar el sitio en un nuevo servidor
-1. Instalar una copia limpia de WordPress en el nuevo hosting o entorno local.
-2. Acceder al nuevo panel `/wp-admin`, ir a **Plugins > Añadir nuevo**, buscar e instalar **All-in-One WP Migration** y activarlo.
-3. Ir a **All-in-One WP Migration > Importar**.
-4. Seleccionar **Importar desde > Archivo** y cargar el respaldo `.wpress` previamente descargado.
-5. Confirmar la advertencia de sobrescritura de la base de datos y esperar a que finalice el proceso.
-6. Una vez completado, ir a **Ajustes > Enlaces permanentes** y hacer clic en **Guardar cambios** (dos veces si es necesario) para regenerar el archivo `.htaccess` y evitar errores 404 en las páginas internas.
+* `proyecto/examen.md`: Documentación principal de entrega, evidencias visuales y reflexión final.
+* `proyecto/decisiones.md`: Registro de arquitectura, plugins, diseño y seguridad.
+* `proyecto/lighthouse.md`: Resultados de auditoría de rendimiento, accesibilidad, buenas prácticas y SEO.
+* `proyecto/prompts/`: Bitácora estructurada del trabajo asistido por IA (`00-contexto.md`, `01-home.md`, `02-imagenes.md`, `03-politicas.md`).
+* `proyecto/capturas/captura/capturas/`: Capturas de respaldo de Stitch, producción, respaldo `.wpress` y Lighthouse.
