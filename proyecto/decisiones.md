@@ -52,3 +52,8 @@ Respecto a la planificación inicial presentada en la Sumativa 2, se mantuvieron
 
 - **Mejora elegida:** Catálogo visual de servicios de estética (extensiones de pestañas, lash lifting, diseño de cejas y kits de cuidado) con precios, duración y fichas detalladas de cuidados posteriores y políticas de reserva.
 - **Por qué es importante para mi emprendimiento:** En Studio Ash las clientas necesitan conocer la duración exacta de cada sesión, el valor en CLP, el abono requerido y los cuidados previos antes de agendar. Tener un catálogo estructurado con fichas claras reduce dudas repetitivas por WhatsApp y aumenta la conversión de reservas confirmadas.
+## Incidente técnico y recuperación (previo a la 3.ª entrega)
+
+* **Qué ocurrió:** El día anterior a la tercera entrega se produjo un bloqueo en la instalación de WordPress que impidió acceder con normalidad al sitio y puso en riesgo el avance construido hasta ese momento.
+* **Cómo se resolvió:** Con apoyo de la docente durante la revisión, se logró recuperar la estructura y el contenido de las páginas principales en WordPress. Posteriormente, realicé manualmente el reacomodo de los bloques en el editor, la reincorporación y optimización de las imágenes del emprendimiento y la verificación de los enlaces y políticas en el pie de página.
+* **Aprendizaje y medida preventiva:** Este inconveniente evidenció los riesgos operativos de trabajar en un CMS sin respaldos frecuentes, por lo que para la entrega final se generó una copia de seguridad completa mediante *All-in-One WP Migration* y se documentó el estado tanto en entorno local como en producción.
