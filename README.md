@@ -14,8 +14,8 @@ Proyecto de desarrollo web para **Studio Ash**, estudio especializado en extensi
 
 ## Respaldo del Sitio (`.wpress`)
 
-* **Archivo de respaldo:** `studioash-infinityfree-me-20261214-163850-4ow9p6tvrmb0.wpress` (192.28 MB, generado el 14 de diciembre de 2026 mediante All-in-One WP Migration).
-* **Enlace de descarga del respaldo:** [Descargar respaldo completo en Google Drive]([PEGAR_AQUÍ_EL_ENLACE_DE_GOOGLE_DRIVE]) *(no se aloja directamente en el repositorio por superar el límite de 100 MB de GitHub).*
+* **Archivo de respaldo:** `studioash-infinityfree-me-20261216-140020-62kc7yiiz45u.wpress` (281,9 MB, generado el 16 de diciembre de 2026 mediante All-in-One WP Migration).
+* **Enlace de descarga del respaldo:** [Descargar respaldo completo en Google Drive](https://drive.google.com/file/d/1H_H30Rga-A71maLUjOEvsBMAHyEkXPKL/view?usp=sharing) *(no se aloja directamente en el repositorio por superar el límite de 100 MB de GitHub)*.
 * **Evidencia visual:** [`proyecto/capturas/backups.png`](./proyecto/capturas/backups.png).
 
 ---
@@ -23,7 +23,7 @@ Proyecto de desarrollo web para **Studio Ash**, estudio especializado en extensi
 ## Estructura del Repositorio
 
 * `proyecto/examen.md`: Documentación principal de entrega, evidencias visuales y reflexión final.
-* `proyecto/decisiones.md`: Registro de arquitectura, plugins, diseño y seguridad.
+* `proyecto/decisiones.md`: Registro de arquitectura, plugins, diseño, seguridad e incidentes resueltos.
 * `proyecto/lighthouse.md`: Resultados de auditoría de rendimiento, accesibilidad, buenas prácticas y SEO.
 * `proyecto/prompts/`: Bitácora estructurada del trabajo asistido por IA (`00-contexto.md`, `01-home.md`, `02-imagenes.md`, `03-politicas.md`).
 * `proyecto/capturas/`: Capturas de respaldo de Stitch, entorno local, producción, respaldo `.wpress` y Lighthouse.
