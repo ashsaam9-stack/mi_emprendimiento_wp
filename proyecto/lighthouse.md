@@ -24,4 +24,4 @@
 
 ## Captura de Respaldo
 
-![Auditoría Lighthouse Móvil](./capturas/captura/capturas/05-lighthouse-movil.png)
+proyecto/capturas/05-lighthouse-movil.png
