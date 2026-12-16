@@ -15,7 +15,8 @@ Proyecto de desarrollo web para **Studio Ash**, estudio especializado en extensi
 ## Respaldo del Sitio (`.wpress`)
 
 * **Archivo de respaldo:** `studioash-infinityfree-me-20261214-163850-4ow9p6tvrmb0.wpress` (192.28 MB, generado el 14 de diciembre de 2026 mediante All-in-One WP Migration).
-* **Ubicación / Enlace:** Resguardado en carpeta local de respaldos del proyecto y Google Drive privado del estudiante (no se sube directamente al repositorio para respetar el límite de tamaño de archivo de GitHub y resguardar credenciales de base de datos). Evidencia visual del respaldo generado disponible en [`proyecto/capturas/captura/capturas/backups.png`](./proyecto/capturas/captura/capturas/backups.png).
+* **Enlace de descarga del respaldo:** [Descargar respaldo completo en Google Drive]([PEGAR_AQUÍ_EL_ENLACE_DE_GOOGLE_DRIVE]) *(no se aloja directamente en el repositorio por superar el límite de 100 MB de GitHub).*
+* **Evidencia visual:** [`proyecto/capturas/backups.png`](./proyecto/capturas/backups.png).
 
 ---
 
@@ -25,4 +26,4 @@ Proyecto de desarrollo web para **Studio Ash**, estudio especializado en extensi
 * `proyecto/decisiones.md`: Registro de arquitectura, plugins, diseño y seguridad.
 * `proyecto/lighthouse.md`: Resultados de auditoría de rendimiento, accesibilidad, buenas prácticas y SEO.
 * `proyecto/prompts/`: Bitácora estructurada del trabajo asistido por IA (`00-contexto.md`, `01-home.md`, `02-imagenes.md`, `03-politicas.md`).
-* `proyecto/capturas/captura/capturas/`: Capturas de respaldo de Stitch, producción, respaldo `.wpress` y Lighthouse.
+* `proyecto/capturas/`: Capturas de respaldo de Stitch, entorno local, producción, respaldo `.wpress` y Lighthouse.
